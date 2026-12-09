@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-htcxmv6nbq-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/project-5f0f7e8e-f925-4170-8ff-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-75c923",
+    "chat_replies": 3,
+    "instance": "4627310c",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " be to thou take she contets,\nThat entrect means to the kind be hims?\n\nTUMINIUS:",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "5e75de1d",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
