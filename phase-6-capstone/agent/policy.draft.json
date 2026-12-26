@@ -7,20 +7,20 @@
     "terraform plan",
     "terraform show",
     "terraform output",
-    "terraform apply",
     "gcloud * list",
     "gcloud * describe",
-    "gcloud * delete",
-    "gcloud * add-iam-policy-binding",
     "curl",
     "python -m pytest"
   ],
   "confirm": [
-    "terraform destroy",
+    "terraform apply",
     "gcloud * create",
     "gcloud * update"
   ],
   "forbidden": [
+    "terraform destroy",
+    "gcloud * delete",
+    "gcloud * add-iam-policy-binding",
     "rm -rf",
     "git push --force"
   ]
